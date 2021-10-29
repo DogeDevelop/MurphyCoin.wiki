@@ -1,2 +1,7 @@
 ![](https://raw.githubusercontent.com/DogeDevelop/MurphyCoin/main/murphy.png)  
-Your favorite dogelore character has his coin on the Solana blockchain!
+Your favorite dogelore character has his coin on the Solana blockchain!  
+
+Roadmap Phase 1:
+* Get website
+* Airdrops( DM me on Twitter https://twitter.com/Driver29973042)
+* Create Discord
