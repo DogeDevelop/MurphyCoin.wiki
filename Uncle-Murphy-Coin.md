@@ -4,4 +4,3 @@ Your favorite dogelore character has his own coin on the Solana blockchain!
 
 Roadmap Phase 1:
 * Airdrops( Follow me on [Twitter](https://twitter.com/Driver29973042)!)
-* Create Discord
